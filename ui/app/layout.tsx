@@ -31,6 +31,9 @@ const structuredData = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  verification: {
+    google: "3ElyhhIsLzqI2VjEoQLhqgkCELj5jkWsOk1T0ZTImGU",
+  },
   title: "IMBA / MIR — One Tick, One World",
   description: "A bilingual video game and mathematics project whose living World runs on Lean 4.",
   alternates: {
