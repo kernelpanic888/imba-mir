@@ -72,7 +72,9 @@ test("server-renders the Imba game shell", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
+  const visibleHtml = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/giu, "");
   assert.match(html, /<title>IMBA \/ MIR — One Tick, One World<\/title>/i);
+  assert.match(html, /"alternateName":"IMBA \/ МИР"/u);
   assert.match(html, /IMBA/);
   assert.match(html, /PLAYER ← DOMAIN → LIVING WORLD/);
   assert.match(html, /Player on the left and living World on the right/);
@@ -89,7 +91,7 @@ test("server-renders the Imba game shell", async () => {
   assert.match(html, /OBSERVABLE → WORLD/);
   assert.match(html, /Shadow/i);
   assert.match(html, /aria-label="Game version v[\d.]+"/);
-  assert.doesNotMatch(html, /[А-Яа-яЁё]/u);
+  assert.doesNotMatch(visibleHtml, /[А-Яа-яЁё]/u);
   assert.match(html, /class="menu-primary" disabled/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|Building your site/i);
 });
