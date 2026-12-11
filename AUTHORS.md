@@ -1,6 +1,6 @@
 # Author
 
-**IMBA / МИР** is an original game and research project by
+**Math&Magic** is an original game and research project by
 [Aleksey Salkutsan](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/).
 
 - GitHub: [kernelpanic888](https://github.com/kernelpanic888)

@@ -1,8 +1,8 @@
-# IMBA / MIR
+# Math&Magic
 
-![IMBA / MIR — The Raven on the Green Road](docs/assets/imba-mir-cover.png)
+![Math&Magic — The Raven on the Green Road](docs/assets/math-magic-cover.png)
 
-## [▶ PLAY IMBA / MIR](https://imba-mir-aleksey.kernelpanic888.chatgpt.site/)
+## [▶ PLAY Math&Magic](https://imba-mir-aleksey.kernelpanic888.chatgpt.site/)
 
 > Один ворон · одна дорога · живой Мир  
 > One raven · one road · a living World
@@ -15,7 +15,7 @@
 
 **Categories:** Video game · Mathematics · Lean 4 formal methods
 
-Imba is a one-player game about building an unbounded stack in one square
+Math&Magic is a one-player game about building an unbounded stack in one square
 World. Every tick waits for manual confirmation before it becomes Imba + 1.
 Nature eventually interrupts the line; a four-axis throw and a chosen plane
 absorb part of the impact, while the complementary plane always remains open.

@@ -1,4 +1,4 @@
-# IMBA sound placeholders
+# Math&Magic sound placeholders
 
 The prologue already emits these stable cue IDs, but deliberately plays no
 audio until final assets are produced:

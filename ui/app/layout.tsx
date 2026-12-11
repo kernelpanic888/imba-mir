@@ -6,8 +6,7 @@ const siteUrl = "https://imba-mir-aleksey.kernelpanic888.chatgpt.site";
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "VideoGame",
-  name: "IMBA / MIR",
-  alternateName: "IMBA / МИР",
+  name: "Math&Magic",
   url: `${siteUrl}/`,
   description:
     "A free bilingual browser game where formal expressions become observable actions in a living procedural world.",
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
   verification: {
     google: "3ElyhhIsLzqI2VjEoQLhqgkCELj5jkWsOk1T0ZTImGU",
   },
-  title: "IMBA / MIR — One Tick, One World",
+  title: "Math&Magic — One Tick, One World",
   description: "A bilingual video game and mathematics project whose living World runs on Lean 4.",
   alternates: {
     canonical: "/",
@@ -51,11 +50,11 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "IMBA / MIR — One Raven, One Road, a Living World",
+    title: "Math&Magic — One Raven, One Road, a Living World",
     description: "Formal expressions become observable actions on the road to the Emerald Castle.",
     type: "website",
     url: `${siteUrl}/`,
-    siteName: "IMBA / MIR",
+    siteName: "Math&Magic",
     locale: "en_US",
     alternateLocale: ["ru_RU"],
     images: [
@@ -69,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "IMBA / MIR — One Raven, One Road, a Living World",
+    title: "Math&Magic — One Raven, One Road, a Living World",
     description: "Formal expressions become observable actions on the road to the Emerald Castle.",
     images: [`${siteUrl}/og.png`],
   },

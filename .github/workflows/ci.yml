@@ -1,4 +1,4 @@
-name: Verify IMBA / MIR
+name: Verify Math&Magic
 
 on:
   push:

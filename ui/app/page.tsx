@@ -1525,7 +1525,7 @@ export default function WorldHome() {
           </div>
           <span className="game-menu-version" aria-label={`Версия игры ${GAME_VERSION}`}>{GAME_VERSION}</span>
           <header>
-            <span>IMBA / МИР</span>
+            <span>Math&amp;Magic</span>
             <div className="game-menu-head-tools">
               <b>ГЛАВА {selectedChapter.numeral} · {selectedChapter.title}</b>
               <div className="game-menu-language" role="group" aria-label="Выбор языка">
@@ -1591,7 +1591,7 @@ export default function WorldHome() {
                 <button type="button" onClick={() => setSourcesOpen(false)} aria-label="Закрыть источники"><span>ЗАКРЫТЬ</span><b>×</b><small>ESC</small></button>
               </header>
               <article className="source-author">
-                <div><small>АВТОР ИГРЫ · ИССЛЕДОВАТЕЛЬ · ХРАНИТЕЛЬ КАНОНА</small><h3>{AUTHOR_NAME}</h3><p>IMBA — авторское переосмысление пути к Изумрудному городу, собранное из формальной математики, проверяемого кода и оригинального сюжета.</p></div>
+                <div><small>АВТОР ИГРЫ · ИССЛЕДОВАТЕЛЬ · ХРАНИТЕЛЬ КАНОНА</small><h3>{AUTHOR_NAME}</h3><p>Math&amp;Magic — авторское переосмысление пути к Изумрудному городу, собранное из формальной математики, проверяемого кода и оригинального сюжета.</p></div>
                 <nav aria-label="Ссылки автора">
                   {AUTHOR_LINKS.map((link) => <a key={link.label} href={link.href} target="_blank" rel="noreferrer"><span>{link.label}</span><b>{link.title}</b><small>{link.note}</small><i>↗</i></a>)}
                 </nav>
@@ -2269,7 +2269,7 @@ export default function WorldHome() {
         <div className="event-log"><h3>ХОД ТЕКУЩЕГО ЦИКЛА</h3>{recentMessages.map((message, index) => <p key={`${index}-${message}`} className={index === 0 ? "latest" : ""}><span>{String((world?.messages.length ?? 1) - index).padStart(2, "0")}</span>{translateText(locale, message)}</p>)}</div>
         <div className="surrender-log"><h3>СОБЫТИЯ МИРА / КОМПЕНСАЦИЯ</h3>{(world?.worldEvents.length ?? 0) === 0 ? <p className="empty">Мир ещё не входил в прямой контакт.</p> : world?.worldEvents.slice(-3).reverse().map((event, index) => <div key={`${event.form}-${index}`} data-form={event.form}><span>{event.class} · {event.form} · κ{event.power}</span><b>{translateText(locale, event.title)}</b><small>HP {event.before.life}→{event.after.life}; резерв {event.before.reserve}→{event.after.reserve}; нагрузка {event.before.load}→{event.after.load}</small></div>)}</div>
       </section>
-      <footer className="world-footer"><span>IMBA / SHADOW + CONTINUITY</span><b>Sh(D) → J / ∂D → Rᴅ → СРЕЗ 3 · OBSERVE → ADMIT → CERTIFY → APPEND</b><span>Σ{world?.continuity.epoch ?? 0} · R{world?.shadow?.relicOrder ?? 0} · C{world?.living.certificate ?? 0}</span></footer>
+      <footer className="world-footer"><span>Math&amp;Magic / SHADOW + CONTINUITY</span><b>Sh(D) → J / ∂D → Rᴅ → СРЕЗ 3 · OBSERVE → ADMIT → CERTIFY → APPEND</b><span>Σ{world?.continuity.epoch ?? 0} · R{world?.shadow?.relicOrder ?? 0} · C{world?.living.certificate ?? 0}</span></footer>
     </main>
     </LocalizedTree>
   );
@@ -2415,7 +2415,7 @@ function LegacyHome() {
           <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
           <div>
             <p className="eyebrow">TACTICAL ROGUELITE / PROTOCOL 0.1</p>
-            <h1>IMBA</h1>
+            <h1>Math&amp;Magic</h1>
           </div>
         </div>
         <div className="core-status" data-connected={connected}>
@@ -2578,7 +2578,7 @@ function LegacyHome() {
       </section>
 
       <footer>
-        <span>IMBA / LOCAL PROTOTYPE V0.1</span>
+        <span>Math&amp;Magic / LOCAL PROTOTYPE V0.1</span>
         <p><b>ESC</b> снять выбор · <b>R</b> бросить D0 · правило боя подтверждается Lean</p>
         <span>{game ? `SEED ${game.seed}` : "NO SIGNAL"}</span>
       </footer>

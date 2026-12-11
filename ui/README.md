@@ -1,4 +1,4 @@
-# Imba interface
+# Math&Magic interface
 
 Current release: **0.1.7**. See the [release journal](CHANGELOG.md).
 

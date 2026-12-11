@@ -1,6 +1,6 @@
 # Contributing
 
-Спасибо за интерес к **IMBA / МИР**.
+Спасибо за интерес к **Math&Magic**.
 
 1. Create a focused branch from `main`.
 2. Keep game rules in Lean; Python and the web interface must consume the

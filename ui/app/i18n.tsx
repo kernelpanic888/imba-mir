@@ -6,7 +6,6 @@ export const LOCALE_MEMORY_KEY = "imba.locale.v1";
 
 const EN: Record<string, string> = {
   // Menu and common interface
-  "IMBA / МИР": "IMBA / MIR",
   "ГЛАВА": "CHAPTER",
   "ГЛАВА ": "CHAPTER ",
   "ГЛАВНОЕ МЕНЮ": "MAIN MENU",
@@ -210,14 +209,14 @@ const EN: Record<string, string> = {
   "Codex использовался как инженерный агент: анализировал проект, писал и редактировал код, собирал игру, запускал тесты и проверял интерфейс в браузере. Финальные требования и творческие решения задавал автор.": "Codex was used as an engineering agent: it analyzed the project, wrote and edited code, built the game, ran tests, and checked the interface. The author defined the final requirements and creative decisions.",
   "ИЗУМРУДНАЯ АЛЛЮЗИЯ": "THE EMERALD ALLUSION",
   "Литературный первоисточник — не пересказ": "A literary source, not a retelling",
-  "Каталог и цифровая копия первого издания в Library of Congress. IMBA использует мотив пути и Изумрудного города как свободную аллюзию, но рассказывает собственную историю.": "The Library of Congress catalogue and digital copy of the first edition. IMBA uses the journey and Emerald City as a free allusion while telling its own story.",
+  "Каталог и цифровая копия первого издания в Library of Congress. Math&Magic использует мотив пути и Изумрудного города как свободную аллюзию, но рассказывает собственную историю.": "The Library of Congress catalogue and digital copy of the first edition. Math&Magic uses the journey and Emerald City as a free allusion while telling its own story.",
   "Публично доступный английский текст Баума для документальной сверки мотивов.": "Baum’s publicly available English text for documentary comparison of motifs.",
   "МАТЕМАТИЧЕСКИЙ КАРКАС": "MATHEMATICAL FRAMEWORK",
   "Морфизмы, композиция, инварианты, доказательство": "Morphisms, composition, invariants, proof",
   "Историческая категориальная опора для языка объектов, отображений и сохраняемой структуры.": "A historical categorical foundation for objects, mappings, and preserved structure.",
   "Систематическая опора для категорий, функторов, естественных преобразований и композиции.": "A systematic foundation for categories, functors, natural transformations, and composition.",
   "Открытое современное введение в категориальный язык, на котором читается формула Morᵢ(A,B).": "An open modern introduction to the categorical language in which Morᵢ(A,B) is read.",
-  "Официальная документация доказательного ядра, которое допускает или удерживает переходы IMBA.": "Official documentation for the proof kernel that admits or holds IMBA transitions.",
+  "Официальная документация доказательного ядра, которое допускает или удерживает переходы Math&Magic.": "Official documentation for the proof kernel that admits or holds Math&Magic transitions.",
   "ЖИВОЙ МИР И ГРАНИЦА": "THE LIVING WORLD AND THE BOUNDARY",
   "Авторский исследовательский корпус и физиология устойчивости": "The author’s research corpus and the physiology of stability",
   "Идентичность, допустимая история состояний, память сессий, рефлексия и монотонный сертификат.": "Identity, admissible state history, session memory, reflection, and a monotone certificate.",
@@ -245,7 +244,7 @@ const EN: Record<string, string> = {
   "ЗАКРЫТЬ": "CLOSE",
   "Закрыть источники": "Close sources",
   "АВТОР ИГРЫ · ИССЛЕДОВАТЕЛЬ · ХРАНИТЕЛЬ КАНОНА": "GAME AUTHOR · RESEARCHER · KEEPER OF CANON",
-  "IMBA — авторское переосмысление пути к Изумрудному городу, собранное из формальной математики, проверяемого кода и оригинального сюжета.": "IMBA is an authorial reimagining of the journey to the Emerald City, built from formal mathematics, verifiable code, and an original narrative.",
+  "Math&Magic — авторское переосмысление пути к Изумрудному городу, собранное из формальной математики, проверяемого кода и оригинального сюжета.": "Math&Magic is an authorial reimagining of the journey to the Emerald City, built from formal mathematics, verifiable code, and an original narrative.",
   "Ссылки автора": "Author links",
   "Документальные источники игры": "Documentary sources for the game",
   "КОНТУР": "THREAD",

@@ -66,16 +66,16 @@ async function proxyWithMetrics(request, recordedKeys) {
   return response;
 }
 
-test("server-renders the Imba game shell", async () => {
+test("server-renders the Math&Magic game shell", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
   const visibleHtml = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/giu, "");
-  assert.match(html, /<title>IMBA \/ MIR — One Tick, One World<\/title>/i);
-  assert.match(html, /"alternateName":"IMBA \/ МИР"/u);
-  assert.match(html, /IMBA/);
+  assert.match(html, /<title>Math(?:&amp;|&)Magic — One Tick, One World<\/title>/i);
+  assert.match(html, /"name":"Math&Magic"/u);
+  assert.match(html, />Math(?:&amp;|&)Magic</u);
   assert.match(html, /PLAYER ← DOMAIN → LIVING WORLD/);
   assert.match(html, /Player on the left and living World on the right/);
   assert.match(html, /PLAYER LIFE/);
@@ -587,7 +587,7 @@ test("starter preview is fully removed", async () => {
   assert.match(page, /ПРЯМОЕ НАБЛЮДЕНИЕ ЗАПРЕЩЕНО/);
   assert.match(page, /Sh\(D\).*R/);
   assert.doesNotMatch(page, /layers\.slice\(-10\)/);
-  assert.match(layout, /IMBA \/ MIR — One Tick, One World/);
+  assert.match(layout, /Math&Magic — One Tick, One World/);
   assert.match(layout, /<html lang="en">/);
   assert.match(page, /useState<Locale>\("en"\)/);
   assert.match(layout, /viewportFit:\s*"cover"/);

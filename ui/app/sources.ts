@@ -73,7 +73,7 @@ export const ARCHIVE_GROUPS: ArchiveGroup[] = [
         label: "1900 / LOC",
         title: "L. Frank Baum — The Wonderful Wizard of Oz",
         href: "https://www.loc.gov/item/03032405/",
-        note: "Каталог и цифровая копия первого издания в Library of Congress. IMBA использует мотив пути и Изумрудного города как свободную аллюзию, но рассказывает собственную историю.",
+        note: "Каталог и цифровая копия первого издания в Library of Congress. Math&Magic использует мотив пути и Изумрудного города как свободную аллюзию, но рассказывает собственную историю.",
       },
       {
         label: "TEXT / PG55",
@@ -111,7 +111,7 @@ export const ARCHIVE_GROUPS: ArchiveGroup[] = [
         label: "LEAN 4",
         title: "The Lean Language Reference",
         href: "https://lean-lang.org/doc/reference/latest/",
-        note: "Официальная документация доказательного ядра, которое допускает или удерживает переходы IMBA.",
+        note: "Официальная документация доказательного ядра, которое допускает или удерживает переходы Math&Magic.",
       },
     ],
   },
