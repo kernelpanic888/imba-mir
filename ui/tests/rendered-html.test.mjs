@@ -76,6 +76,7 @@ test("server-renders the Math&Magic game shell", async () => {
   assert.match(html, /<title>Math(?:&amp;|&)Magic — One Tick, One World<\/title>/i);
   assert.match(html, /"name":"Math&Magic"/u);
   assert.match(html, />Math(?:&amp;|&)Magic</u);
+  assert.match(visibleHtml, /class="game-menu-brand"><span>Math(?:&amp;|&)Magic<\/span><a[^>]*href="https:\/\/chertogi-razuma-research\.kernelpanic888\.chatgpt\.site\/"[^>]*>Chambers<\/a>/u);
   assert.match(html, /PLAYER ← DOMAIN → LIVING WORLD/);
   assert.match(html, /Player on the left and living World on the right/);
   assert.match(html, /PLAYER LIFE/);

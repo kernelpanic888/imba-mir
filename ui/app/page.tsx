@@ -1525,7 +1525,12 @@ export default function WorldHome() {
           </div>
           <span className="game-menu-version" aria-label={`Версия игры ${GAME_VERSION}`}>{GAME_VERSION}</span>
           <header>
-            <span>Math&amp;Magic</span>
+            <div className="game-menu-brand">
+              <span>Math&amp;Magic</span>
+              <a href={AUTHOR_LINKS[0].href} target="_blank" rel="noopener noreferrer" aria-label={locale === "en" ? "Chambers of the First Distinction" : "Чертоги первого различия"}>
+                {locale === "en" ? "Chambers" : "Чертоги"}
+              </a>
+            </div>
             <div className="game-menu-head-tools">
               <b>ГЛАВА {selectedChapter.numeral} · {selectedChapter.title}</b>
               <div className="game-menu-language" role="group" aria-label="Выбор языка">
